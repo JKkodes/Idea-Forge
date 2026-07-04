@@ -4,7 +4,7 @@ IdeaForge is a conversational AI tool that helps you stress-test an idea before 
 
 ## Why it exists
 
-Most people — students, first-time founders, anyone with a new idea — start building or committing time before checking whether the idea actually holds up. By the time something breaks, the time's already spent. IdeaForge exists to catch that earlier, in minutes instead of weeks.
+Most people, students, first-time founders, anyone with a new idea — start building or committing time before checking whether the idea actually holds up. By the time something breaks, the time's already spent. IdeaForge exists to catch that earlier, in minutes instead of weeks.
 
 ## Features
 
@@ -29,7 +29,7 @@ Most people — students, first-time founders, anyone with a new idea — start 
 
 ## Getting started
 
-IdeaForge is a single HTML file — no build step, no installation, no backend.
+IdeaForge is a single HTML file no build step, no installation, no backend.
 
 1. Download `index.html`
 2. Open it in any modern browser
