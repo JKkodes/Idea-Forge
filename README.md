@@ -33,12 +33,12 @@ IdeaForge is a single HTML file no build step, no installation, no backend.
 
 1. Download `index.html`
 2. Open it in any modern browser
-3. On first launch, you'll be asked for a free Gemini API key — get one in under a minute at [aistudio.google.com/apikey](https://aistudio.google.com/apikey)
+3. On first launch, you'll be asked for a free Gemini API key get one in under a minute at [aistudio.google.com/apikey](https://aistudio.google.com/apikey)
 4. Your key is stored only in your browser's local storage and is sent only to Google's API — never anywhere else
 
 ## Tech stack
 
-- HTML / CSS / vanilla JavaScript — no framework, no build tooling
+- HTML / CSS / vanilla JavaScript no framework, no build tooling
 - [Google Gemini API](https://ai.google.dev/) (`gemini-2.5-flash`) for all reasoning
 
 ## Design notes
