@@ -1,12 +1,12 @@
 # IdeaForge
 
-**Turn a vague idea into a tested decision — before you build it.**
+**Turn a vague idea into a tested decision before you build it.**
 
-IdeaForge is a conversational AI tool that helps you stress-test an idea before you commit real time to it. Instead of jumping straight from "I have an idea" to "let me start building," it walks you through clarifying the idea, surfacing the assumptions it depends on, mapping out the risks, and comparing it against common patterns of what tends to work and what tends to fail — then puts the final call in your hands.
+IdeaForge is a conversational AI tool that helps you stress-test an idea before you commit real time to it. Instead of jumping straight from "I have an idea" to "let me start building," it walks you through clarifying the idea, surfacing the assumptions it depends on, mapping out the risks, and comparing it against common patterns of what tends to work and what tends to fail, then puts the final call in your hands.
 
 ## Why it exists
 
-Most people — students, first-time founders, anyone with a new idea — start building or committing time before checking whether the idea actually holds up. By the time something breaks, the time's already spent. IdeaForge exists to catch that earlier, in minutes instead of weeks.
+Most people, whether students, first-time founders, anyone with a new idea start building or committing time before checking whether the idea actually holds up. By the time something breaks, the time's already spent. IdeaForge exists to catch that earlier, in minutes instead of weeks.
 
 ## Features
 
@@ -31,7 +31,7 @@ Most people — students, first-time founders, anyone with a new idea — start 
 
 ## Getting started
 
-IdeaForge is a single HTML file — no build step, no installation, no backend.
+IdeaForge is a single HTML file, no build step, no installation, no backend.
 
 1. Download `index.html`
 2. Open it in any modern browser
@@ -45,6 +45,6 @@ IdeaForge is a single HTML file — no build step, no installation, no backend.
 
 ## Design notes
 
-**Why a single file, no backend?** Simplicity and portability — it runs anywhere, instantly, with nothing to install. Because there's no backend to hold a secret server-side, the app asks for your own API key at runtime instead of shipping one — meaning the source stays fully public and inspectable with nothing sensitive in it.
+**Why a single file, no backend?** Simplicity and portability: it runs anywhere, instantly, with nothing to install. Because there's no backend to hold a secret server-side, the app asks for your own API key at runtime instead of shipping one — meaning the source stays fully public and inspectable with nothing sensitive in it.
 
 **Why does the AI ask before deciding?** The core design principle behind IdeaForge: it reasons, you decide. At every stage where the system could just hand you an answer, it instead hands you the reasoning and waits for your call — including a hard decision gate before any plan is generated, and honest signals (like flagging high market risk) even after you've already committed to building.
