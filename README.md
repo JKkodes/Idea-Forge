@@ -35,16 +35,16 @@ IdeaForge is a single HTML file, no build step, no installation, no backend.
 
 1. Download `index.html`
 2. Open it in any modern browser
-3. On first launch, you'll be asked for a free Gemini API key — get one in under a minute at [aistudio.google.com/apikey](https://aistudio.google.com/apikey)
-4. Your key is stored only in your browser's local storage and is sent only to Google's API — never anywhere else
+3. On first launch, you'll be asked for a free Gemini API key, get one in under a minute at [aistudio.google.com/apikey](https://aistudio.google.com/apikey)
+4. Your key is stored only in your browser's local storage and is sent only to Google's API, never anywhere else
 
 ## Tech stack
 
-- HTML / CSS / vanilla JavaScript — no framework, no build tooling
+- HTML / CSS / vanilla JavaScript, no framework, no build tooling
 - [Google Gemini API](https://ai.google.dev/) (`gemini-2.5-flash`) for all reasoning
 
 ## Design notes
 
-**Why a single file, no backend?** Simplicity and portability: it runs anywhere, instantly, with nothing to install. Because there's no backend to hold a secret server-side, the app asks for your own API key at runtime instead of shipping one — meaning the source stays fully public and inspectable with nothing sensitive in it.
+**Why a single file, no backend?** Simplicity and portability: it runs anywhere, instantly, with nothing to install. Because there's no backend to hold a secret server-side, the app asks for your own API key at runtime instead of shipping one, meaning the source stays fully public and inspectable with nothing sensitive in it.
 
-**Why does the AI ask before deciding?** The core design principle behind IdeaForge: it reasons, you decide. At every stage where the system could just hand you an answer, it instead hands you the reasoning and waits for your call — including a hard decision gate before any plan is generated, and honest signals (like flagging high market risk) even after you've already committed to building.
+**Why does the AI ask before deciding?** The core design principle behind IdeaForge: it reasons, you decide. At every stage where the system could just hand you an answer, it instead hands you the reasoning and waits for your call, including a hard decision gate before any plan is generated, and honest signals (like flagging high market risk) even after you've already committed to building.
