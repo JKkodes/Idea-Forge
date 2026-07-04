@@ -25,7 +25,7 @@ Most people, whether students, first-time founders, anyone with a new idea start
 3. **Assumption Surfacing**: what has to be true for this to work
 4. **Risk Analysis**: what breaks if it isn't
 5. **Reference Profile**: how this compares to known patterns
-6. **Decision Gate**: you choose — BUILD / PIVOT / DROP
+6. **Decision Gate**: you choose: BUILD / PIVOT / DROP
 7. **Execution Plan**: a real 30/60/90-day roadmap, only on BUILD
 8. **Challenge My Idea**: a second pass that finds the plan's weakest link
 
