@@ -1,5 +1,5 @@
-# Idea-Forge
-**Turn a vague idea into a tested decision — before you build it.**
+# IdeaForge
+**Turn a vague idea into a tested decision, before you build it.**
 IdeaForge is a conversational AI tool that helps you stress-test an idea before you commit real time to it. Instead of jumping straight from "I have an idea" to "let me start building," it walks you through clarifying the idea, surfacing the assumptions it depends on, mapping out the risks, and comparing it against common patterns of what tends to work and what tends to fail — then puts the final call in your hands.
 
 ## Why it exists
@@ -8,24 +8,24 @@ Most people — students, first-time founders, anyone with a new idea — start 
 
 ## Features
 
-- **Conversational idea clarification** — answers targeted questions about your user, the real problem, and why this even needs AI
-- **Assumption surfacing** — names the things you're quietly betting on
-- **Risk mapping** — what happens if those assumptions are wrong, with mitigations
-- **Reference profile** — compares your idea against common success and failure patterns for that category
-- **Human-locked decision gate** — you explicitly choose BUILD, PIVOT, or DROP; the AI never decides this for you
-- **30/60/90-day execution plan** — generated only after you commit to building, ending in one concrete first step
-- **Challenge My Idea** — a second AI pass that stress-tests your own plan to find its single weakest, least-validated assumption
+- **Conversational idea clarification**: answers targeted questions about your user, the real problem, and why this even needs AI
+- **Assumption surfacing**: names the things you're quietly betting on
+- **Risk mapping**: what happens if those assumptions are wrong, with mitigations
+- **Reference profile**: compares your idea against common success and failure patterns for that category
+- **Human-locked decision gate**: you explicitly choose BUILD, PIVOT, or DROP; the AI never decides this for you
+- **30/60/90-day execution plan**: generated only after you commit to building, ending in one concrete first step
+- **Challenge My Idea**: a second AI pass that stress-tests your own plan to find its single weakest, least-validated assumption
 
 ## How it works
 
-1. **Idea Capture** — describe your idea in plain language
-2. **Clarification** — the system asks what it actually needs to know
-3. **Assumption Surfacing** — what has to be true for this to work
-4. **Risk Analysis** — what breaks if it isn't
-5. **Reference Profile** — how this compares to known patterns
-6. **Decision Gate** — you choose: BUILD / PIVOT / DROP
-7. **Execution Plan** — a real 30/60/90-day roadmap, only on BUILD
-8. **Challenge My Idea** — a second pass that finds the plan's weakest link
+1. **Idea Capture**: describe your idea in plain language
+2. **Clarification**: the system asks what it actually needs to know
+3. **Assumption Surfacing**: what has to be true for this to work
+4. **Risk Analysis**: what breaks if it isn't
+5. **Reference Profile**: how this compares to known patterns
+6. **Decision Gate**: you choose: BUILD / PIVOT / DROP
+7. **Execution Plan**: a real 30/60/90-day roadmap, only on BUILD
+8. **Challenge My Idea**: a second pass that finds the plan's weakest link
 
 ## Getting started
 
