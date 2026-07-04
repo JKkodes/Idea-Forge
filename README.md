@@ -1,10 +1,12 @@
 # IdeaForge
-**Turn a vague idea into a tested decision, before you build it.**
-IdeaForge is a conversational AI tool that helps you stress-test an idea before you commit real time to it. Instead of jumping straight from "I have an idea" to "let me start building," it walks you through clarifying the idea, surfacing the assumptions it depends on, mapping out the risks, and comparing it against common patterns of what tends to work and what tends to fail then puts the final call in your hands.
+
+**Turn a vague idea into a tested decision — before you build it.**
+
+IdeaForge is a conversational AI tool that helps you stress-test an idea before you commit real time to it. Instead of jumping straight from "I have an idea" to "let me start building," it walks you through clarifying the idea, surfacing the assumptions it depends on, mapping out the risks, and comparing it against common patterns of what tends to work and what tends to fail — then puts the final call in your hands.
 
 ## Why it exists
 
-Most people, students, first-time founders, anyone with a new idea start building or committing time before checking whether the idea actually holds up. By the time something breaks, the time's already spent. IdeaForge exists to catch that earlier, in minutes instead of weeks.
+Most people — students, first-time founders, anyone with a new idea — start building or committing time before checking whether the idea actually holds up. By the time something breaks, the time's already spent. IdeaForge exists to catch that earlier, in minutes instead of weeks.
 
 ## Features
 
@@ -23,26 +25,26 @@ Most people, students, first-time founders, anyone with a new idea start buildin
 3. **Assumption Surfacing**: what has to be true for this to work
 4. **Risk Analysis**: what breaks if it isn't
 5. **Reference Profile**: how this compares to known patterns
-6. **Decision Gate**: you choose: BUILD / PIVOT / DROP
+6. **Decision Gate**: you choose — BUILD / PIVOT / DROP
 7. **Execution Plan**: a real 30/60/90-day roadmap, only on BUILD
 8. **Challenge My Idea**: a second pass that finds the plan's weakest link
 
 ## Getting started
 
-IdeaForge is a single HTML file no build step, no installation, no backend.
+IdeaForge is a single HTML file — no build step, no installation, no backend.
 
 1. Download `index.html`
 2. Open it in any modern browser
-3. On first launch, you'll be asked for a free Gemini API key get one in under a minute at [aistudio.google.com/apikey](https://aistudio.google.com/apikey)
+3. On first launch, you'll be asked for a free Gemini API key — get one in under a minute at [aistudio.google.com/apikey](https://aistudio.google.com/apikey)
 4. Your key is stored only in your browser's local storage and is sent only to Google's API — never anywhere else
 
 ## Tech stack
 
-- HTML / CSS / vanilla JavaScript no framework, no build tooling
+- HTML / CSS / vanilla JavaScript — no framework, no build tooling
 - [Google Gemini API](https://ai.google.dev/) (`gemini-2.5-flash`) for all reasoning
 
 ## Design notes
 
-**Why a single file, no backend?** Simplicity and portability it runs anywhere, instantly, with nothing to install. Because there's no backend to hold a secret server-side, the app asks for your own API key at runtime instead of shipping one meaning the source stays fully public and inspectable with nothing sensitive in it.
+**Why a single file, no backend?** Simplicity and portability — it runs anywhere, instantly, with nothing to install. Because there's no backend to hold a secret server-side, the app asks for your own API key at runtime instead of shipping one — meaning the source stays fully public and inspectable with nothing sensitive in it.
 
-**Why does the AI ask before deciding?** The core design principle behind IdeaForge: it reasons, you decide. At every stage where the system could just hand you an answer, it instead hands you the reasoning and waits for your call including a hard decision gate before any plan is generated, and honest signals (like flagging high market risk) even after you've already committed to building.
+**Why does the AI ask before deciding?** The core design principle behind IdeaForge: it reasons, you decide. At every stage where the system could just hand you an answer, it instead hands you the reasoning and waits for your call — including a hard decision gate before any plan is generated, and honest signals (like flagging high market risk) even after you've already committed to building.
