@@ -4,6 +4,9 @@
 
 IdeaForge is a conversational AI tool that helps you stress-test an idea before you commit real time to it. Instead of jumping straight from "I have an idea" to "let me start building," it walks you through clarifying the idea, surfacing the assumptions it depends on, mapping out the risks, and comparing it against common patterns of what tends to work and what tends to fail, then puts the final call in your hands.
 
+# Live Demo
+**[Live Demo](https://jkkodes.github.io/Idea-Forge/)**
+
 ## Why it exists
 
 Most people, whether students, first-time founders, anyone with a new idea start building or committing time before checking whether the idea actually holds up. By the time something breaks, the time's already spent. IdeaForge exists to catch that earlier, in minutes instead of weeks.
