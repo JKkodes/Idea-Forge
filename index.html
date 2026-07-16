@@ -700,8 +700,11 @@
       <h2>Enter your Gemini API key</h2>
       <p>IdeaForge calls the Google Gemini API directly from your browser, so it needs your own key to run. Get a free key at <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a> — it's only stored in your browser, never sent anywhere else.</p>
       <input id="api-key-input" type="password" placeholder="Paste your Gemini API key here" autocomplete="off" />
+      <label for="api-model-input" style="display:block; font-size:0.8rem; color:#999; margin-bottom:0.35rem;">Model (leave as-is unless you want a specific one)</label>
+      <input id="api-model-input" type="text" placeholder="gemini-flash-latest" autocomplete="off" style="width:100%; box-sizing:border-box; background:#161310; color:#e8e8e8; border:1px solid #3a3226; border-radius:6px; padding:0.6rem 0.75rem; font-size:0.9rem; margin-bottom:0.85rem;" />
       <div><button id="api-key-save-btn">Save and continue</button></div>
       <p id="api-key-error">Please enter a key before continuing.</p>
+      <p id="api-model-error" style="color:#e85f5f; font-size:0.8rem; margin-top:0.6rem; display:none;">That model name was rejected by Google. Check the model field above.</p>
     </div>
   </div>
 
@@ -732,14 +735,18 @@
   </div>
 
   <script>
-    const API_KEY_STORAGE = 'ideaforge_gemini_key';
+const API_KEY_STORAGE = 'ideaforge_gemini_key';
+    const MODEL_STORAGE = 'ideaforge_gemini_model';
+    const DEFAULT_MODEL = 'gemini-flash-latest';
     let GEMINI_API_KEY = localStorage.getItem(API_KEY_STORAGE) || '';
-    const GEMINI_MODEL = 'gemini-2.5-flash'; 
+    let GEMINI_MODEL = localStorage.getItem(MODEL_STORAGE) || DEFAULT_MODEL;
 
     function showApiKeyModal() {
       document.getElementById('api-key-overlay').classList.remove('hidden');
       document.getElementById('api-key-input').value = '';
+      document.getElementById('api-model-input').value = GEMINI_MODEL || DEFAULT_MODEL;
       document.getElementById('api-key-error').style.display = 'none';
+      document.getElementById('api-model-error').style.display = 'none';
       document.getElementById('api-key-input').focus();
     }
 
@@ -749,15 +756,17 @@
 
     function saveApiKeyFromModal() {
       const val = document.getElementById('api-key-input').value.trim();
+      const modelVal = document.getElementById('api-model-input').value.trim() || DEFAULT_MODEL;
       if (!val) {
         document.getElementById('api-key-error').style.display = 'block';
         return;
       }
       GEMINI_API_KEY = val;
+      GEMINI_MODEL = modelVal;
       localStorage.setItem(API_KEY_STORAGE, val);
+      localStorage.setItem(MODEL_STORAGE, modelVal);
       hideApiKeyModal();
     }
-
     document.getElementById('api-key-save-btn').addEventListener('click', saveApiKeyFromModal);
     document.getElementById('api-key-input').addEventListener('keydown', (e) => {
       if (e.key === 'Enter') saveApiKeyFromModal();
@@ -1565,8 +1574,7 @@ Note: verdict is an internal severity tag for the evidence gap (survive=testable
           generationConfig: { maxOutputTokens: 16384, temperature: 0.7 },
         }),
       });
-
-      if (!response.ok) {
+if (!response.ok) {
         const errBody = await response.text();
         if (response.status === 400 || response.status === 403) {
           localStorage.removeItem(API_KEY_STORAGE);
@@ -1574,9 +1582,14 @@ Note: verdict is an internal severity tag for the evidence gap (survive=testable
           showApiKeyModal();
           throw new Error('That API key was rejected by Google. Please re-enter a valid key in the box that just appeared.');
         }
+        if (response.status === 404) {
+          showApiKeyModal();
+          const modelErrEl = document.getElementById('api-model-error');
+          if (modelErrEl) modelErrEl.style.display = 'block';
+          throw new Error(`The model "${GEMINI_MODEL}" isn't available. Fix the model field in the box that just appeared (try "${DEFAULT_MODEL}") — your API key is untouched.`);
+        }
         throw new Error(`Gemini API error (${response.status}): ${errBody}`);
       }
-
       const data = await response.json();
       const finishReason = data?.candidates?.[0]?.finishReason;
       const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
