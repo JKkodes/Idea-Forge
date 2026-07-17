@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IdeaForge</title>
+  <link rel="icon" type="image/png" href="logo.png?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="api-key-overlay" class="hidden">
+    <div id="api-key-box">
+      <h2>Enter your Gemini API key</h2>
+      <p>IdeaForge calls the Google Gemini API directly from your browser, so it needs your own key to run. Get a free key at <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a>, it's only stored in your browser, never sent anywhere else.</p>
+      <input id="api-key-input" type="password" placeholder="Paste your Gemini API key here" autocomplete="off" />
+      <label for="api-model-input" style="display:block; font-size:0.8rem; color:#999; margin-bottom:0.35rem;">Model (leave as-is unless you want a specific one)</label>
+      <input id="api-model-input" type="text" placeholder="gemini-flash-latest" autocomplete="off" style="width:100%; box-sizing:border-box; background:#160204; color:#e8e8e8; border:1px solid #53041B; border-radius:6px; padding:0.6rem 0.75rem; font-size:0.9rem; margin-bottom:0.85rem;" />
+      <div><button id="api-key-save-btn">Save and continue</button></div>
+      <p id="api-key-error">Please enter a key before continuing.</p>
+      <p id="api-model-error" style="color:#e85f5f; font-size:0.8rem; margin-top:0.6rem; display:none;">That model name was rejected by Google. Check the model field above.</p>
+    </div>
+  </div>
+
+  <div class="app">
+    <aside class="panel chat-panel">
+      <header class="chat-header">
+<h1 class="logo"><img src="image.png" alt="IdeaForge logo" class="logo-icon"></h1>     
+   <p class="tagline"> The Step Before Step One </p>
+        <button id="change-key-btn" title="Update your Gemini API key">🔑 API Key</button>
+      </header>
+      <div id="chat-messages" class="chat-messages"></div>
+      <footer class="chat-input-area">
+        <textarea id="message-input" placeholder="Describe your idea…" rows="2"></textarea>
+        <button id="send-btn" class="send-btn">Send</button>
+      </footer>
+    </aside>
+
+    <main class="panel plan-panel">
+      <header class="plan-toolbar">
+        <h2 class="plan-toolbar-title">Execution Plan</h2>
+        <button id="stress-test-btn" class="stress-test-btn" hidden>🔥 Challenge My Idea</button>
+      </header>
+      <div class="plan-scroll">
+        <div id="plan-panel"></div>
+        <div id="stress-test-section"></div>
+      </div>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
