@@ -42,7 +42,7 @@ IdeaForge runs entirely in the browser, no build step, no installation, no backe
 
 ## Tech stack
 
-- HTML / CSS / vanilla JavaScript, split into `index.html`, `styles.css`, and `script.js`; no framework, no build tooling
+- HTML / CSS / vanilla JavaScript, split into `index.html`, `style.css`, and `script.js`; no framework, no build tooling
 - [Google Gemini API](https://ai.google.dev/) (defaults to `gemini-flash-latest`, configurable to any Gemini model you have access to) for all reasoning
 
 ## Design notes
