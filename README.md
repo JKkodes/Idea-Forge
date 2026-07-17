@@ -1,5 +1,5 @@
-# IdeaForge
-
+# IdeaForge --> The Step Before Step One
+### The Step Before Step One
 **Turn a vague idea into a tested decision before you build it.**
 
 IdeaForge is a conversational AI tool that helps you stress-test an idea before you commit real time to it. Instead of jumping straight from "I have an idea" to "let me start building," it walks you through clarifying the idea, surfacing the assumptions it depends on, mapping out the risks, and comparing it against common patterns of what tends to work and what tends to fail, then puts the final call in your hands.
@@ -34,17 +34,17 @@ Most people, whether students, first-time founders, anyone with a new idea start
 
 ## Getting started
 
-IdeaForge is a single HTML file, no build step, no installation, no backend.
+IdeaForge runs entirely in the browser, no build step, no installation, no backend.
 
-1. Download `index.html`
-2. Open it in any modern browser
+1. Download `index.html`, `styles.css`, `script.js`, and `logo.png`, keeping all four in the same folder
+2. Open `index.html` in any modern browser
 3. On first launch, you'll be asked for a free Gemini API key, get one in under a minute at [aistudio.google.com/apikey](https://aistudio.google.com/apikey)
 4. Your key is stored only in your browser's local storage and is sent only to Google's API, never anywhere else
 
 ## Tech stack
 
-- HTML / CSS / vanilla JavaScript, no framework, no build tooling
-- [Google Gemini API](https://ai.google.dev/) (`gemini-2.5-flash`) for all reasoning
+- HTML / CSS / vanilla JavaScript, split into `index.html`, `styles.css`, and `script.js`; no framework, no build tooling
+- [Google Gemini API](https://ai.google.dev/) (defaults to `gemini-flash-latest`, configurable to any Gemini model you have access to) for all reasoning
 
 ## Design notes
 
